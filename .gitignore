@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Rights-pending evaluation assets served by the dev server only (see vite.config.ts)
+local-assets/
+
+# Playwright output
+playwright-report/
+test-results/
+.playwright-mcp/
+
+# Large third-party source archives (keep locally, record SHA256 in docs instead)
+evaluation/**/*.zip
+
+# Raw/unaccepted model files: commit only accepted, rights-cleared assets via public/assets/
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.obj
+!public/assets/**/*.glb
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,16 @@
+{
+  "InputFile": "C:\\Users\\title\\Downloads\\skeletal_muscle_cell_anatomy.glb",
+  "Bytes": 1792184,
+  "DeclaredLength": 1792184,
+  "MeshInstances": 0,
+  "Vertices": 0.0,
+  "Triangles": 0.0,
+  "License": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+  "SHA256": "EBA5B08C1107024175CCA01FBF956C2BDEF164AC77826F9F91628E7706D97BA9",
+  "MeshLabels": [],
+  "Limitations": [
+    "Wireframe preview only",
+    "No clinical or independent anatomy validation",
+    "Scene scale is not physically calibrated"
+  ]
+}

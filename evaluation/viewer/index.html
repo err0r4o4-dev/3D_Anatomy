@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evaluation shaded viewer</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0f1419; color: #e6edf3; font: 13px system-ui, sans-serif; overflow: hidden; }
+  #hud { position: fixed; left: 8px; top: 8px; background: #171d24cc; padding: 6px 8px; border-radius: 6px; white-space: pre; }
+  #note { position: fixed; left: 8px; bottom: 8px; color: #e0a43a; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="hud">loading…</div>
+<div id="note">Evaluation render only. Not anatomically reviewed. Not for clinical use.</div>
+<script type="module">
+// Query: ?model=<name>&view=front|back|right|left|top&wire=0|1
+//        &only=FJ1,FJ2 (show only these nodes)  &focus=x,y,z&radius=r (world units; overrides auto-fit)
+//        &batch=1 (runtime BatchedMesh; enables window.__api hide/isolate/highlight)
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+const q = new URLSearchParams(location.search);
+const model = q.get('model') ?? 'muscle';
+const view = q.get('view') ?? 'front';
+const hud = document.getElementById('hud');
+const state = (window.__viewer = { model, view, ready: false, error: null });
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0f1419);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x334455, 1.2));
+const key = new THREE.DirectionalLight(0xffffff, 2.2);
+scene.add(key);
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.0001, 1000);
+
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const t0 = performance.now();
+loader.load(
+  `/models/${model}.glb`,
+  (gltf) => {
+    const root = gltf.scene;
+    const only = q.get('only') ? new Set(q.get('only').split(',')) : null;
+    let meshes = 0, triangles = 0;
+    root.traverse((o) => {
+      if (!o.isMesh) return;
+      if (only && !only.has(o.name)) { o.visible = false; return; }
+      meshes++;
+      const g = o.geometry;
+      triangles += (g.index ? g.index.count : g.attributes.position.count) / 3;
+      // Keep the file's own materials (incl. doubleSided) so the render reflects the asset as authored.
+      if (q.get('wire') === '1') o.material = new THREE.MeshBasicMaterial({ color: 0x4fb3bf, wireframe: true });
+    });
+    scene.add(root);
+    root.updateMatrixWorld(true);
+
+    const box = new THREE.Box3();
+    root.traverse((o) => { if (o.isMesh && o.visible) box.expandByObject(o); });
+    const size = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+    if (q.get('focus')) center.fromArray(q.get('focus').split(',').map(Number));
+    const dirs = { front: [0, 0, 1], back: [0, 0, -1], right: [1, 0, 0], left: [-1, 0, 0], top: [0, 1, 0.0001] };
+    const dir = new THREE.Vector3(...(dirs[view] ?? dirs.front)).normalize();
+    const radius = q.get('radius') ? Number(q.get('radius')) : size.length() / 2;
+    const dist = radius / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2)) * 1.05;
+    camera.position.copy(center).addScaledVector(dir, dist);
+    camera.near = dist / 100; camera.far = dist * 10; camera.updateProjectionMatrix();
+    camera.lookAt(center);
+    key.position.copy(camera.position).add(new THREE.Vector3(radius, radius, 0));
+
+    // ?batch=1: merge all visible meshes into one BatchedMesh at load time (GLB unchanged).
+    // Per-structure identity is kept as instance ids -> node (FJ) names.
+    let batched = null;
+    const idToName = [];
+    const nameToId = new Map();
+    const white = new THREE.Color(1, 1, 1);
+    const accent = new THREE.Color(0x4fb3bf);
+    let baseColor = white;
+    if (q.get('batch') === '1') {
+      const sources = [];
+      root.traverse((o) => { if (o.isMesh && o.visible) sources.push(o); });
+      const material = sources[0].material;
+      if (sources.some((m) => m.material !== material)) throw new Error('batch=1 requires one shared material');
+      // Dequantize (KHR_mesh_quantization) to Float32 so every geometry has identical attribute types.
+      const toFloat = (attr) => {
+        const out = new Float32Array(attr.count * attr.itemSize);
+        for (let i = 0; i < attr.count; i++) for (let k = 0; k < attr.itemSize; k++) out[i * attr.itemSize + k] = attr.getComponent(i, k);
+        return new THREE.BufferAttribute(out, attr.itemSize);
+      };
+      const geoms = sources.map((m) => {
+        const g = new THREE.BufferGeometry();
+        g.setAttribute('position', toFloat(m.geometry.attributes.position));
+        g.setAttribute('normal', toFloat(m.geometry.attributes.normal));
+        g.setIndex(new THREE.BufferAttribute(Uint32Array.from(m.geometry.index.array), 1));
+        return g;
+      });
+      const vCount = geoms.reduce((n, g) => n + g.attributes.position.count, 0);
+      const iCount = geoms.reduce((n, g) => n + g.index.count, 0);
+      baseColor = material.color.clone();
+      material.color.set(1, 1, 1); // per-instance colors carry the base color, so highlight is a true color swap
+      batched = new THREE.BatchedMesh(sources.length, vCount, iCount, material);
+      sources.forEach((m, i) => {
+        const id = batched.addInstance(batched.addGeometry(geoms[i]));
+        batched.setMatrixAt(id, m.matrixWorld);
+        batched.setColorAt(id, baseColor);
+        idToName[id] = m.name;
+        nameToId.set(m.name, id);
+      });
+      scene.remove(root);
+      scene.add(batched);
+    }
+
+    const draw = () => { renderer.render(scene, camera); return renderer.info.render.calls; };
+    const sync = () => { const gl = renderer.getContext(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4)); };
+    const needBatch = () => { if (!batched) throw new Error('requires ?batch=1'); };
+    window.__api = {
+      // Average ms per rendered+synced frame (local indication only, not a device benchmark).
+      bench(n = 30) { draw(); sync(); const t = performance.now(); for (let i = 0; i < n; i++) { draw(); sync(); } return +((performance.now() - t) / n).toFixed(2); },
+      // nx, ny in normalized device coordinates (-1..1). Returns node (FJ) name or null.
+      pick(nx, ny) {
+        const rc = new THREE.Raycaster();
+        rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
+        const hit = rc.intersectObject(batched ?? root, true)[0];
+        return hit ? (batched ? idToName[hit.batchId] : hit.object.name) : null;
+      },
+      hide(name) { needBatch(); batched.setVisibleAt(nameToId.get(name), false); return draw(); },
+      isolate(names) { needBatch(); const keep = new Set(names); idToName.forEach((n, id) => batched.setVisibleAt(id, keep.has(n))); return draw(); },
+      showAll() { needBatch(); idToName.forEach((n, id) => batched.setVisibleAt(id, true)); return draw(); },
+      highlight(name) { needBatch(); idToName.forEach((n, id) => batched.setColorAt(id, n === name ? accent : baseColor)); return draw(); },
+      visibleCount() { needBatch(); return idToName.filter((n, id) => batched.getVisibleAt(id)).length; },
+    };
+
+    renderer.render(scene, camera);
+    const loadMs = Math.round(performance.now() - t0);
+    Object.assign(state, {
+      ready: true, loadMs, meshes, triangles: Math.round(triangles),
+      bboxMin: box.min.toArray().map((v) => +v.toFixed(4)), bboxMax: box.max.toArray().map((v) => +v.toFixed(4)),
+      sizeWorld: size.toArray().map((v) => +v.toFixed(4)),
+      renderer: renderer.getContext().getParameter(renderer.getContext().VERSION),
+      drawCalls: renderer.info.render.calls,
+      batched: !!batched,
+      multiDraw: renderer.extensions.has('WEBGL_multi_draw'),
+    });
+    hud.textContent = `${model} · ${view}\nmeshes ${meshes} · triangles ${state.triangles}\nsize (world units) ${state.sizeWorld.join(' × ')}\nload ${loadMs} ms · draw calls ${state.drawCalls}`;
+  },
+  undefined,
+  (err) => { state.error = String(err?.message ?? err); hud.textContent = `LOAD ERROR: ${state.error}`; },
+);
+</script>
+</body>
+</html>

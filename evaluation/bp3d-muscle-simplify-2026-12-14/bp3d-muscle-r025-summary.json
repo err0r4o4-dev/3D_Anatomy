@@ -1,0 +1,2705 @@
+{
+  "name": "bp3d-muscle-r025",
+  "input": "bp3d-muscle-isa-raw.glb",
+  "options": {
+    "ratio": 0.25,
+    "error": 0.001,
+    "minTriangles": 500
+  },
+  "optionsMeaning": "ratio = target fraction of vertices kept; error = limit as fraction of each mesh radius; nodes under minTriangles untouched",
+  "nodes": 323,
+  "nodesSkipped": 23,
+  "trianglesBefore": 2086974,
+  "trianglesAfter": 813394,
+  "keptRatioOverall": 0.3897,
+  "bboxMaxDeltaMm": 4.9701,
+  "worstBboxDeltaNodes": [
+    {
+      "node": "FJ1547",
+      "trianglesBefore": 1362,
+      "trianglesAfter": 1032,
+      "keptRatio": 0.7577,
+      "skipped": false,
+      "bboxMaxDelta": 4.9701,
+      "englishName": null
+    },
+    {
+      "node": "FJ1547M",
+      "trianglesBefore": 1362,
+      "trianglesAfter": 1036,
+      "keptRatio": 0.7606,
+      "skipped": false,
+      "bboxMaxDelta": 4.9701,
+      "englishName": "Lateral lumbar intertransversarius"
+    },
+    {
+      "node": "FJ1439",
+      "trianglesBefore": 2510,
+      "trianglesAfter": 1130,
+      "keptRatio": 0.4502,
+      "skipped": false,
+      "bboxMaxDelta": 1.2927,
+      "englishName": "Right tibialis anterior"
+    },
+    {
+      "node": "FJ1439M",
+      "trianglesBefore": 2510,
+      "trianglesAfter": 1130,
+      "keptRatio": 0.4502,
+      "skipped": false,
+      "bboxMaxDelta": 1.2927,
+      "englishName": "Left tibialis anterior"
+    },
+    {
+      "node": "FJ1429M",
+      "trianglesBefore": 2512,
+      "trianglesAfter": 628,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.7255,
+      "englishName": "Left plantaris"
+    },
+    {
+      "node": "FJ1544",
+      "trianglesBefore": 7422,
+      "trianglesAfter": 2042,
+      "keptRatio": 0.2751,
+      "skipped": false,
+      "bboxMaxDelta": 0.4301,
+      "englishName": "Right spinalis thoracis"
+    },
+    {
+      "node": "FJ1496",
+      "trianglesBefore": 1148,
+      "trianglesAfter": 560,
+      "keptRatio": 0.4878,
+      "skipped": false,
+      "bboxMaxDelta": 0.3099,
+      "englishName": "Right flexor carpi radialis"
+    },
+    {
+      "node": "FJ1496M",
+      "trianglesBefore": 1148,
+      "trianglesAfter": 562,
+      "keptRatio": 0.4895,
+      "skipped": false,
+      "bboxMaxDelta": 0.3099,
+      "englishName": "Left flexor carpi radialis"
+    },
+    {
+      "node": "FJ1544M",
+      "trianglesBefore": 7422,
+      "trianglesAfter": 2038,
+      "keptRatio": 0.2746,
+      "skipped": false,
+      "bboxMaxDelta": 0.27,
+      "englishName": "Left spinalis thoracis"
+    },
+    {
+      "node": "FJ1421",
+      "trianglesBefore": 3172,
+      "trianglesAfter": 934,
+      "keptRatio": 0.2945,
+      "skipped": false,
+      "bboxMaxDelta": 0.269,
+      "englishName": "Right gracilis"
+    }
+  ],
+  "output": {
+    "file": "bp3d-muscle-r025.glb",
+    "bytes": 9062060,
+    "sha256": "1131A0BC48022B14322468AF7362A41106C09AE398182DFFC9883B2B97415EDB"
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2
+  },
+  "perNode": [
+    {
+      "node": "FJ1294",
+      "trianglesBefore": 2360,
+      "trianglesAfter": 1712,
+      "keptRatio": 0.7254,
+      "skipped": false,
+      "bboxMaxDelta": 0.011
+    },
+    {
+      "node": "FJ1295",
+      "trianglesBefore": 3560,
+      "trianglesAfter": 1550,
+      "keptRatio": 0.4354,
+      "skipped": false,
+      "bboxMaxDelta": 0.0071
+    },
+    {
+      "node": "FJ1304",
+      "trianglesBefore": 3316,
+      "trianglesAfter": 1460,
+      "keptRatio": 0.4403,
+      "skipped": false,
+      "bboxMaxDelta": 0.0199
+    },
+    {
+      "node": "FJ1306",
+      "trianglesBefore": 4360,
+      "trianglesAfter": 2352,
+      "keptRatio": 0.5394,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ1308",
+      "trianglesBefore": 2576,
+      "trianglesAfter": 1152,
+      "keptRatio": 0.4472,
+      "skipped": false,
+      "bboxMaxDelta": 0.001
+    },
+    {
+      "node": "FJ1322",
+      "trianglesBefore": 3604,
+      "trianglesAfter": 1704,
+      "keptRatio": 0.4728,
+      "skipped": false,
+      "bboxMaxDelta": 0.0297
+    },
+    {
+      "node": "FJ1323",
+      "trianglesBefore": 2836,
+      "trianglesAfter": 1120,
+      "keptRatio": 0.3949,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1345",
+      "trianglesBefore": 2342,
+      "trianglesAfter": 1756,
+      "keptRatio": 0.7498,
+      "skipped": false,
+      "bboxMaxDelta": 0.0022
+    },
+    {
+      "node": "FJ1346",
+      "trianglesBefore": 3542,
+      "trianglesAfter": 1572,
+      "keptRatio": 0.4438,
+      "skipped": false,
+      "bboxMaxDelta": 0.0286
+    },
+    {
+      "node": "FJ1355",
+      "trianglesBefore": 3276,
+      "trianglesAfter": 1514,
+      "keptRatio": 0.4621,
+      "skipped": false,
+      "bboxMaxDelta": 0.018
+    },
+    {
+      "node": "FJ1357",
+      "trianglesBefore": 4360,
+      "trianglesAfter": 2448,
+      "keptRatio": 0.5615,
+      "skipped": false,
+      "bboxMaxDelta": 0.0234
+    },
+    {
+      "node": "FJ1359",
+      "trianglesBefore": 2548,
+      "trianglesAfter": 1194,
+      "keptRatio": 0.4686,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ1373",
+      "trianglesBefore": 3546,
+      "trianglesAfter": 1744,
+      "keptRatio": 0.4918,
+      "skipped": false,
+      "bboxMaxDelta": 0.0158
+    },
+    {
+      "node": "FJ1374",
+      "trianglesBefore": 2812,
+      "trianglesAfter": 1204,
+      "keptRatio": 0.4282,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ1383",
+      "trianglesBefore": 646,
+      "trianglesAfter": 546,
+      "keptRatio": 0.8452,
+      "skipped": false,
+      "bboxMaxDelta": 0.087
+    },
+    {
+      "node": "FJ1383M",
+      "trianglesBefore": 646,
+      "trianglesAfter": 546,
+      "keptRatio": 0.8452,
+      "skipped": false,
+      "bboxMaxDelta": 0.087
+    },
+    {
+      "node": "FJ1384",
+      "trianglesBefore": 674,
+      "trianglesAfter": 558,
+      "keptRatio": 0.8279,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1384M",
+      "trianglesBefore": 674,
+      "trianglesAfter": 558,
+      "keptRatio": 0.8279,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1385",
+      "trianglesBefore": 266,
+      "trianglesAfter": 266,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1385M",
+      "trianglesBefore": 266,
+      "trianglesAfter": 266,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1386",
+      "trianglesBefore": 632,
+      "trianglesAfter": 490,
+      "keptRatio": 0.7753,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1386M",
+      "trianglesBefore": 632,
+      "trianglesAfter": 492,
+      "keptRatio": 0.7785,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1387",
+      "trianglesBefore": 368,
+      "trianglesAfter": 368,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1387M",
+      "trianglesBefore": 368,
+      "trianglesAfter": 368,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1388",
+      "trianglesBefore": 772,
+      "trianglesAfter": 674,
+      "keptRatio": 0.8731,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1388M",
+      "trianglesBefore": 772,
+      "trianglesAfter": 674,
+      "keptRatio": 0.8731,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1389",
+      "trianglesBefore": 328,
+      "trianglesAfter": 328,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1389M",
+      "trianglesBefore": 328,
+      "trianglesAfter": 328,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1390",
+      "trianglesBefore": 1276,
+      "trianglesAfter": 964,
+      "keptRatio": 0.7555,
+      "skipped": false,
+      "bboxMaxDelta": 0.0499
+    },
+    {
+      "node": "FJ1390M",
+      "trianglesBefore": 1276,
+      "trianglesAfter": 960,
+      "keptRatio": 0.7524,
+      "skipped": false,
+      "bboxMaxDelta": 0.0499
+    },
+    {
+      "node": "FJ1391",
+      "trianglesBefore": 786,
+      "trianglesAfter": 686,
+      "keptRatio": 0.8728,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1391M",
+      "trianglesBefore": 786,
+      "trianglesAfter": 686,
+      "keptRatio": 0.8728,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1399",
+      "trianglesBefore": 200,
+      "trianglesAfter": 200,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1399M",
+      "trianglesBefore": 200,
+      "trianglesAfter": 200,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1400",
+      "trianglesBefore": 1068,
+      "trianglesAfter": 748,
+      "keptRatio": 0.7004,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1400M",
+      "trianglesBefore": 1068,
+      "trianglesAfter": 740,
+      "keptRatio": 0.6929,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1401",
+      "trianglesBefore": 1464,
+      "trianglesAfter": 788,
+      "keptRatio": 0.5383,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1401M",
+      "trianglesBefore": 1464,
+      "trianglesAfter": 796,
+      "keptRatio": 0.5437,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1402",
+      "trianglesBefore": 2616,
+      "trianglesAfter": 1070,
+      "keptRatio": 0.409,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1402M",
+      "trianglesBefore": 2616,
+      "trianglesAfter": 1060,
+      "keptRatio": 0.4052,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1403",
+      "trianglesBefore": 5972,
+      "trianglesAfter": 2336,
+      "keptRatio": 0.3912,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ1403M",
+      "trianglesBefore": 5972,
+      "trianglesAfter": 2340,
+      "keptRatio": 0.3918,
+      "skipped": false,
+      "bboxMaxDelta": 0.021
+    },
+    {
+      "node": "FJ1404",
+      "trianglesBefore": 1958,
+      "trianglesAfter": 1188,
+      "keptRatio": 0.6067,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1404M",
+      "trianglesBefore": 1958,
+      "trianglesAfter": 1182,
+      "keptRatio": 0.6037,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1406",
+      "trianglesBefore": 4546,
+      "trianglesAfter": 1734,
+      "keptRatio": 0.3814,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1406M",
+      "trianglesBefore": 4546,
+      "trianglesAfter": 1726,
+      "keptRatio": 0.3797,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1407",
+      "trianglesBefore": 1230,
+      "trianglesAfter": 848,
+      "keptRatio": 0.6894,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1407M",
+      "trianglesBefore": 1230,
+      "trianglesAfter": 850,
+      "keptRatio": 0.6911,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1408",
+      "trianglesBefore": 1668,
+      "trianglesAfter": 722,
+      "keptRatio": 0.4329,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1408M",
+      "trianglesBefore": 1668,
+      "trianglesAfter": 716,
+      "keptRatio": 0.4293,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1409",
+      "trianglesBefore": 1766,
+      "trianglesAfter": 886,
+      "keptRatio": 0.5017,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1409M",
+      "trianglesBefore": 1766,
+      "trianglesAfter": 876,
+      "keptRatio": 0.496,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1410",
+      "trianglesBefore": 3860,
+      "trianglesAfter": 1364,
+      "keptRatio": 0.3534,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1410M",
+      "trianglesBefore": 3860,
+      "trianglesAfter": 1372,
+      "keptRatio": 0.3554,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1411",
+      "trianglesBefore": 1416,
+      "trianglesAfter": 952,
+      "keptRatio": 0.6723,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1411M",
+      "trianglesBefore": 1416,
+      "trianglesAfter": 954,
+      "keptRatio": 0.6737,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1412",
+      "trianglesBefore": 842,
+      "trianglesAfter": 690,
+      "keptRatio": 0.8195,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1412M",
+      "trianglesBefore": 842,
+      "trianglesAfter": 686,
+      "keptRatio": 0.8147,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1413",
+      "trianglesBefore": 2436,
+      "trianglesAfter": 1638,
+      "keptRatio": 0.6724,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1413M",
+      "trianglesBefore": 2436,
+      "trianglesAfter": 1640,
+      "keptRatio": 0.6732,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1414",
+      "trianglesBefore": 4004,
+      "trianglesAfter": 1500,
+      "keptRatio": 0.3746,
+      "skipped": false,
+      "bboxMaxDelta": 0.009
+    },
+    {
+      "node": "FJ1414M",
+      "trianglesBefore": 4004,
+      "trianglesAfter": 1490,
+      "keptRatio": 0.3721,
+      "skipped": false,
+      "bboxMaxDelta": 0.1277
+    },
+    {
+      "node": "FJ1415",
+      "trianglesBefore": 2758,
+      "trianglesAfter": 1124,
+      "keptRatio": 0.4075,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1415M",
+      "trianglesBefore": 2758,
+      "trianglesAfter": 1118,
+      "keptRatio": 0.4054,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1416",
+      "trianglesBefore": 642,
+      "trianglesAfter": 550,
+      "keptRatio": 0.8567,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1416M",
+      "trianglesBefore": 642,
+      "trianglesAfter": 550,
+      "keptRatio": 0.8567,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1417",
+      "trianglesBefore": 402,
+      "trianglesAfter": 402,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1417M",
+      "trianglesBefore": 402,
+      "trianglesAfter": 402,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1418",
+      "trianglesBefore": 2376,
+      "trianglesAfter": 1644,
+      "keptRatio": 0.6919,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1418M",
+      "trianglesBefore": 2376,
+      "trianglesAfter": 1644,
+      "keptRatio": 0.6919,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1419",
+      "trianglesBefore": 3356,
+      "trianglesAfter": 2084,
+      "keptRatio": 0.621,
+      "skipped": false,
+      "bboxMaxDelta": 0.1031
+    },
+    {
+      "node": "FJ1419M",
+      "trianglesBefore": 3356,
+      "trianglesAfter": 2098,
+      "keptRatio": 0.6251,
+      "skipped": false,
+      "bboxMaxDelta": 0.1031
+    },
+    {
+      "node": "FJ1420",
+      "trianglesBefore": 4208,
+      "trianglesAfter": 2202,
+      "keptRatio": 0.5233,
+      "skipped": false,
+      "bboxMaxDelta": 0.041
+    },
+    {
+      "node": "FJ1420M",
+      "trianglesBefore": 4208,
+      "trianglesAfter": 2172,
+      "keptRatio": 0.5162,
+      "skipped": false,
+      "bboxMaxDelta": 0.041
+    },
+    {
+      "node": "FJ1421",
+      "trianglesBefore": 3172,
+      "trianglesAfter": 934,
+      "keptRatio": 0.2945,
+      "skipped": false,
+      "bboxMaxDelta": 0.269
+    },
+    {
+      "node": "FJ1421M",
+      "trianglesBefore": 3172,
+      "trianglesAfter": 932,
+      "keptRatio": 0.2938,
+      "skipped": false,
+      "bboxMaxDelta": 0.269
+    },
+    {
+      "node": "FJ1422",
+      "trianglesBefore": 2862,
+      "trianglesAfter": 1830,
+      "keptRatio": 0.6394,
+      "skipped": false,
+      "bboxMaxDelta": 0.162
+    },
+    {
+      "node": "FJ1422M",
+      "trianglesBefore": 2862,
+      "trianglesAfter": 1824,
+      "keptRatio": 0.6373,
+      "skipped": false,
+      "bboxMaxDelta": 0.162
+    },
+    {
+      "node": "FJ1425",
+      "trianglesBefore": 784,
+      "trianglesAfter": 668,
+      "keptRatio": 0.852,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1425M",
+      "trianglesBefore": 784,
+      "trianglesAfter": 670,
+      "keptRatio": 0.8546,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1426",
+      "trianglesBefore": 2466,
+      "trianglesAfter": 1754,
+      "keptRatio": 0.7113,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1426M",
+      "trianglesBefore": 2466,
+      "trianglesAfter": 1744,
+      "keptRatio": 0.7072,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1427",
+      "trianglesBefore": 1380,
+      "trianglesAfter": 986,
+      "keptRatio": 0.7145,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1427M",
+      "trianglesBefore": 1380,
+      "trianglesAfter": 982,
+      "keptRatio": 0.7116,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1428",
+      "trianglesBefore": 1092,
+      "trianglesAfter": 820,
+      "keptRatio": 0.7509,
+      "skipped": false,
+      "bboxMaxDelta": 0.2517
+    },
+    {
+      "node": "FJ1428M",
+      "trianglesBefore": 1092,
+      "trianglesAfter": 812,
+      "keptRatio": 0.7436,
+      "skipped": false,
+      "bboxMaxDelta": 0.2517
+    },
+    {
+      "node": "FJ1429",
+      "trianglesBefore": 2512,
+      "trianglesAfter": 628,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.2662
+    },
+    {
+      "node": "FJ1429M",
+      "trianglesBefore": 2512,
+      "trianglesAfter": 628,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.7255
+    },
+    {
+      "node": "FJ1430",
+      "trianglesBefore": 858,
+      "trianglesAfter": 656,
+      "keptRatio": 0.7646,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1430M",
+      "trianglesBefore": 858,
+      "trianglesAfter": 658,
+      "keptRatio": 0.7669,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1431",
+      "trianglesBefore": 4900,
+      "trianglesAfter": 2168,
+      "keptRatio": 0.4424,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1431M",
+      "trianglesBefore": 4900,
+      "trianglesAfter": 2162,
+      "keptRatio": 0.4412,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1432",
+      "trianglesBefore": 1196,
+      "trianglesAfter": 982,
+      "keptRatio": 0.8211,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1432M",
+      "trianglesBefore": 1196,
+      "trianglesAfter": 974,
+      "keptRatio": 0.8144,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1434",
+      "trianglesBefore": 3444,
+      "trianglesAfter": 952,
+      "keptRatio": 0.2764,
+      "skipped": false,
+      "bboxMaxDelta": 0.026
+    },
+    {
+      "node": "FJ1434M",
+      "trianglesBefore": 3444,
+      "trianglesAfter": 966,
+      "keptRatio": 0.2805,
+      "skipped": false,
+      "bboxMaxDelta": 0.026
+    },
+    {
+      "node": "FJ1435",
+      "trianglesBefore": 4612,
+      "trianglesAfter": 1468,
+      "keptRatio": 0.3183,
+      "skipped": false,
+      "bboxMaxDelta": 0.2199
+    },
+    {
+      "node": "FJ1435M",
+      "trianglesBefore": 4612,
+      "trianglesAfter": 1474,
+      "keptRatio": 0.3196,
+      "skipped": false,
+      "bboxMaxDelta": 0.22
+    },
+    {
+      "node": "FJ1436",
+      "trianglesBefore": 2712,
+      "trianglesAfter": 832,
+      "keptRatio": 0.3068,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1436M",
+      "trianglesBefore": 2712,
+      "trianglesAfter": 838,
+      "keptRatio": 0.309,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1437",
+      "trianglesBefore": 4418,
+      "trianglesAfter": 1874,
+      "keptRatio": 0.4242,
+      "skipped": false,
+      "bboxMaxDelta": 0.1124
+    },
+    {
+      "node": "FJ1437M",
+      "trianglesBefore": 4418,
+      "trianglesAfter": 1872,
+      "keptRatio": 0.4237,
+      "skipped": false,
+      "bboxMaxDelta": 0.1124
+    },
+    {
+      "node": "FJ1438",
+      "trianglesBefore": 1254,
+      "trianglesAfter": 876,
+      "keptRatio": 0.6986,
+      "skipped": false,
+      "bboxMaxDelta": 0.016
+    },
+    {
+      "node": "FJ1438M",
+      "trianglesBefore": 1254,
+      "trianglesAfter": 874,
+      "keptRatio": 0.697,
+      "skipped": false,
+      "bboxMaxDelta": 0.016
+    },
+    {
+      "node": "FJ1439",
+      "trianglesBefore": 2510,
+      "trianglesAfter": 1130,
+      "keptRatio": 0.4502,
+      "skipped": false,
+      "bboxMaxDelta": 1.2927
+    },
+    {
+      "node": "FJ1439M",
+      "trianglesBefore": 2510,
+      "trianglesAfter": 1130,
+      "keptRatio": 0.4502,
+      "skipped": false,
+      "bboxMaxDelta": 1.2927
+    },
+    {
+      "node": "FJ1440",
+      "trianglesBefore": 5136,
+      "trianglesAfter": 2288,
+      "keptRatio": 0.4455,
+      "skipped": false,
+      "bboxMaxDelta": 0.0606
+    },
+    {
+      "node": "FJ1440M",
+      "trianglesBefore": 5136,
+      "trianglesAfter": 2292,
+      "keptRatio": 0.4463,
+      "skipped": false,
+      "bboxMaxDelta": 0.0607
+    },
+    {
+      "node": "FJ1449M",
+      "trianglesBefore": 2088,
+      "trianglesAfter": 1798,
+      "keptRatio": 0.8611,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1450",
+      "trianglesBefore": 368,
+      "trianglesAfter": 368,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1450M",
+      "trianglesBefore": 368,
+      "trianglesAfter": 368,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1451",
+      "trianglesBefore": 98928,
+      "trianglesAfter": 32926,
+      "keptRatio": 0.3328,
+      "skipped": false,
+      "bboxMaxDelta": 0.012
+    },
+    {
+      "node": "FJ1451M",
+      "trianglesBefore": 98928,
+      "trianglesAfter": 32878,
+      "keptRatio": 0.3323,
+      "skipped": false,
+      "bboxMaxDelta": 0.012
+    },
+    {
+      "node": "FJ1452",
+      "trianglesBefore": 111826,
+      "trianglesAfter": 27956,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.1367
+    },
+    {
+      "node": "FJ1452M",
+      "trianglesBefore": 111826,
+      "trianglesAfter": 27956,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.084
+    },
+    {
+      "node": "FJ1454",
+      "trianglesBefore": 87218,
+      "trianglesAfter": 28400,
+      "keptRatio": 0.3256,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1454M",
+      "trianglesBefore": 87218,
+      "trianglesAfter": 28260,
+      "keptRatio": 0.324,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1455",
+      "trianglesBefore": 89838,
+      "trianglesAfter": 26412,
+      "keptRatio": 0.294,
+      "skipped": false,
+      "bboxMaxDelta": 0.0613
+    },
+    {
+      "node": "FJ1455M",
+      "trianglesBefore": 89838,
+      "trianglesAfter": 26460,
+      "keptRatio": 0.2945,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1456",
+      "trianglesBefore": 9468,
+      "trianglesAfter": 4510,
+      "keptRatio": 0.4763,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1456M",
+      "trianglesBefore": 9468,
+      "trianglesAfter": 4510,
+      "keptRatio": 0.4763,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1459",
+      "trianglesBefore": 49212,
+      "trianglesAfter": 12302,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0699
+    },
+    {
+      "node": "FJ1459M",
+      "trianglesBefore": 49212,
+      "trianglesAfter": 12302,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0094
+    },
+    {
+      "node": "FJ1460",
+      "trianglesBefore": 1640,
+      "trianglesAfter": 1238,
+      "keptRatio": 0.7549,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ1460M",
+      "trianglesBefore": 1640,
+      "trianglesAfter": 1228,
+      "keptRatio": 0.7488,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ1461",
+      "trianglesBefore": 4188,
+      "trianglesAfter": 3106,
+      "keptRatio": 0.7416,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1461M",
+      "trianglesBefore": 4188,
+      "trianglesAfter": 3094,
+      "keptRatio": 0.7388,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1466",
+      "trianglesBefore": 508,
+      "trianglesAfter": 438,
+      "keptRatio": 0.8622,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1466M",
+      "trianglesBefore": 508,
+      "trianglesAfter": 438,
+      "keptRatio": 0.8622,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1469",
+      "trianglesBefore": 714,
+      "trianglesAfter": 594,
+      "keptRatio": 0.8319,
+      "skipped": false,
+      "bboxMaxDelta": 0.227
+    },
+    {
+      "node": "FJ1469M",
+      "trianglesBefore": 714,
+      "trianglesAfter": 596,
+      "keptRatio": 0.8347,
+      "skipped": false,
+      "bboxMaxDelta": 0.227
+    },
+    {
+      "node": "FJ1470",
+      "trianglesBefore": 328,
+      "trianglesAfter": 328,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1470M",
+      "trianglesBefore": 328,
+      "trianglesAfter": 328,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1472",
+      "trianglesBefore": 2186,
+      "trianglesAfter": 1338,
+      "keptRatio": 0.6121,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1472M",
+      "trianglesBefore": 2186,
+      "trianglesAfter": 1344,
+      "keptRatio": 0.6148,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1475",
+      "trianglesBefore": 8698,
+      "trianglesAfter": 2268,
+      "keptRatio": 0.2607,
+      "skipped": false,
+      "bboxMaxDelta": 0.114
+    },
+    {
+      "node": "FJ1475M",
+      "trianglesBefore": 8698,
+      "trianglesAfter": 2280,
+      "keptRatio": 0.2621,
+      "skipped": false,
+      "bboxMaxDelta": 0.022
+    },
+    {
+      "node": "FJ1482",
+      "trianglesBefore": 484,
+      "trianglesAfter": 484,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1482M",
+      "trianglesBefore": 484,
+      "trianglesAfter": 484,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1483",
+      "trianglesBefore": 744,
+      "trianglesAfter": 674,
+      "keptRatio": 0.9059,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1483M",
+      "trianglesBefore": 744,
+      "trianglesAfter": 676,
+      "keptRatio": 0.9086,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1484",
+      "trianglesBefore": 1874,
+      "trianglesAfter": 922,
+      "keptRatio": 0.492,
+      "skipped": false,
+      "bboxMaxDelta": 0.0886
+    },
+    {
+      "node": "FJ1484M",
+      "trianglesBefore": 1874,
+      "trianglesAfter": 902,
+      "keptRatio": 0.4813,
+      "skipped": false,
+      "bboxMaxDelta": 0.0886
+    },
+    {
+      "node": "FJ1485",
+      "trianglesBefore": 1278,
+      "trianglesAfter": 884,
+      "keptRatio": 0.6917,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1485M",
+      "trianglesBefore": 1278,
+      "trianglesAfter": 882,
+      "keptRatio": 0.6901,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1486",
+      "trianglesBefore": 1746,
+      "trianglesAfter": 1044,
+      "keptRatio": 0.5979,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1486M",
+      "trianglesBefore": 1746,
+      "trianglesAfter": 1030,
+      "keptRatio": 0.5899,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1487",
+      "trianglesBefore": 4874,
+      "trianglesAfter": 1650,
+      "keptRatio": 0.3385,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1487M",
+      "trianglesBefore": 4874,
+      "trianglesAfter": 1662,
+      "keptRatio": 0.341,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1488",
+      "trianglesBefore": 444,
+      "trianglesAfter": 444,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1488M",
+      "trianglesBefore": 444,
+      "trianglesAfter": 444,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1489",
+      "trianglesBefore": 2098,
+      "trianglesAfter": 810,
+      "keptRatio": 0.3861,
+      "skipped": false,
+      "bboxMaxDelta": 0.099
+    },
+    {
+      "node": "FJ1489M",
+      "trianglesBefore": 2098,
+      "trianglesAfter": 812,
+      "keptRatio": 0.387,
+      "skipped": false,
+      "bboxMaxDelta": 0.099
+    },
+    {
+      "node": "FJ1490",
+      "trianglesBefore": 2474,
+      "trianglesAfter": 806,
+      "keptRatio": 0.3258,
+      "skipped": false,
+      "bboxMaxDelta": 0.0078
+    },
+    {
+      "node": "FJ1490M",
+      "trianglesBefore": 2474,
+      "trianglesAfter": 822,
+      "keptRatio": 0.3323,
+      "skipped": false,
+      "bboxMaxDelta": 0.0078
+    },
+    {
+      "node": "FJ1491",
+      "trianglesBefore": 1434,
+      "trianglesAfter": 508,
+      "keptRatio": 0.3543,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1491M",
+      "trianglesBefore": 1434,
+      "trianglesAfter": 512,
+      "keptRatio": 0.357,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1492",
+      "trianglesBefore": 4294,
+      "trianglesAfter": 1522,
+      "keptRatio": 0.3544,
+      "skipped": false,
+      "bboxMaxDelta": 0.223
+    },
+    {
+      "node": "FJ1492M",
+      "trianglesBefore": 4294,
+      "trianglesAfter": 1524,
+      "keptRatio": 0.3549,
+      "skipped": false,
+      "bboxMaxDelta": 0.223
+    },
+    {
+      "node": "FJ1493",
+      "trianglesBefore": 720,
+      "trianglesAfter": 468,
+      "keptRatio": 0.65,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1493M",
+      "trianglesBefore": 720,
+      "trianglesAfter": 468,
+      "keptRatio": 0.65,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1494",
+      "trianglesBefore": 998,
+      "trianglesAfter": 658,
+      "keptRatio": 0.6593,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1494M",
+      "trianglesBefore": 998,
+      "trianglesAfter": 656,
+      "keptRatio": 0.6573,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1495",
+      "trianglesBefore": 1326,
+      "trianglesAfter": 676,
+      "keptRatio": 0.5098,
+      "skipped": false,
+      "bboxMaxDelta": 0.0002
+    },
+    {
+      "node": "FJ1495M",
+      "trianglesBefore": 1326,
+      "trianglesAfter": 670,
+      "keptRatio": 0.5053,
+      "skipped": false,
+      "bboxMaxDelta": 0.0002
+    },
+    {
+      "node": "FJ1496",
+      "trianglesBefore": 1148,
+      "trianglesAfter": 560,
+      "keptRatio": 0.4878,
+      "skipped": false,
+      "bboxMaxDelta": 0.3099
+    },
+    {
+      "node": "FJ1496M",
+      "trianglesBefore": 1148,
+      "trianglesAfter": 562,
+      "keptRatio": 0.4895,
+      "skipped": false,
+      "bboxMaxDelta": 0.3099
+    },
+    {
+      "node": "FJ1497",
+      "trianglesBefore": 4838,
+      "trianglesAfter": 1912,
+      "keptRatio": 0.3952,
+      "skipped": false,
+      "bboxMaxDelta": 0.039
+    },
+    {
+      "node": "FJ1497M",
+      "trianglesBefore": 4838,
+      "trianglesAfter": 1910,
+      "keptRatio": 0.3948,
+      "skipped": false,
+      "bboxMaxDelta": 0.039
+    },
+    {
+      "node": "FJ1498",
+      "trianglesBefore": 1442,
+      "trianglesAfter": 966,
+      "keptRatio": 0.6699,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1498M",
+      "trianglesBefore": 1442,
+      "trianglesAfter": 958,
+      "keptRatio": 0.6644,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1499",
+      "trianglesBefore": 866,
+      "trianglesAfter": 542,
+      "keptRatio": 0.6259,
+      "skipped": false,
+      "bboxMaxDelta": 0.049
+    },
+    {
+      "node": "FJ1499M",
+      "trianglesBefore": 866,
+      "trianglesAfter": 542,
+      "keptRatio": 0.6259,
+      "skipped": false,
+      "bboxMaxDelta": 0.049
+    },
+    {
+      "node": "FJ1500",
+      "trianglesBefore": 866,
+      "trianglesAfter": 714,
+      "keptRatio": 0.8245,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1500M",
+      "trianglesBefore": 866,
+      "trianglesAfter": 706,
+      "keptRatio": 0.8152,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1501",
+      "trianglesBefore": 956,
+      "trianglesAfter": 820,
+      "keptRatio": 0.8577,
+      "skipped": false,
+      "bboxMaxDelta": 0.056
+    },
+    {
+      "node": "FJ1501M",
+      "trianglesBefore": 956,
+      "trianglesAfter": 820,
+      "keptRatio": 0.8577,
+      "skipped": false,
+      "bboxMaxDelta": 0.056
+    },
+    {
+      "node": "FJ1502",
+      "trianglesBefore": 4968,
+      "trianglesAfter": 1976,
+      "keptRatio": 0.3977,
+      "skipped": false,
+      "bboxMaxDelta": 0.1093
+    },
+    {
+      "node": "FJ1502M",
+      "trianglesBefore": 4968,
+      "trianglesAfter": 1996,
+      "keptRatio": 0.4018,
+      "skipped": false,
+      "bboxMaxDelta": 0.1093
+    },
+    {
+      "node": "FJ1503",
+      "trianglesBefore": 1838,
+      "trianglesAfter": 1490,
+      "keptRatio": 0.8107,
+      "skipped": false,
+      "bboxMaxDelta": 0.205
+    },
+    {
+      "node": "FJ1503M",
+      "trianglesBefore": 1838,
+      "trianglesAfter": 1498,
+      "keptRatio": 0.815,
+      "skipped": false,
+      "bboxMaxDelta": 0.205
+    },
+    {
+      "node": "FJ1504",
+      "trianglesBefore": 2092,
+      "trianglesAfter": 1734,
+      "keptRatio": 0.8289,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1504M",
+      "trianglesBefore": 2092,
+      "trianglesAfter": 1734,
+      "keptRatio": 0.8289,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1505",
+      "trianglesBefore": 3110,
+      "trianglesAfter": 1948,
+      "keptRatio": 0.6264,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1505M",
+      "trianglesBefore": 3110,
+      "trianglesAfter": 1950,
+      "keptRatio": 0.627,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1506",
+      "trianglesBefore": 878,
+      "trianglesAfter": 690,
+      "keptRatio": 0.7859,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1506M",
+      "trianglesBefore": 878,
+      "trianglesAfter": 686,
+      "keptRatio": 0.7813,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1507",
+      "trianglesBefore": 1042,
+      "trianglesAfter": 848,
+      "keptRatio": 0.8138,
+      "skipped": false,
+      "bboxMaxDelta": 0.1815
+    },
+    {
+      "node": "FJ1507M",
+      "trianglesBefore": 1042,
+      "trianglesAfter": 864,
+      "keptRatio": 0.8292,
+      "skipped": false,
+      "bboxMaxDelta": 0.1815
+    },
+    {
+      "node": "FJ1508",
+      "trianglesBefore": 506,
+      "trianglesAfter": 434,
+      "keptRatio": 0.8577,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1508M",
+      "trianglesBefore": 506,
+      "trianglesAfter": 432,
+      "keptRatio": 0.8538,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1517",
+      "trianglesBefore": 1208,
+      "trianglesAfter": 664,
+      "keptRatio": 0.5497,
+      "skipped": false,
+      "bboxMaxDelta": 0.002
+    },
+    {
+      "node": "FJ1517M",
+      "trianglesBefore": 1208,
+      "trianglesAfter": 674,
+      "keptRatio": 0.5579,
+      "skipped": false,
+      "bboxMaxDelta": 0.002
+    },
+    {
+      "node": "FJ1522",
+      "trianglesBefore": 4742,
+      "trianglesAfter": 2780,
+      "keptRatio": 0.5863,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1522M",
+      "trianglesBefore": 4742,
+      "trianglesAfter": 2774,
+      "keptRatio": 0.585,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1524",
+      "trianglesBefore": 3534,
+      "trianglesAfter": 2664,
+      "keptRatio": 0.7538,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1524M",
+      "trianglesBefore": 3534,
+      "trianglesAfter": 2670,
+      "keptRatio": 0.7555,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1525",
+      "trianglesBefore": 11062,
+      "trianglesAfter": 4848,
+      "keptRatio": 0.4383,
+      "skipped": false,
+      "bboxMaxDelta": 0.0064
+    },
+    {
+      "node": "FJ1525M",
+      "trianglesBefore": 11062,
+      "trianglesAfter": 4856,
+      "keptRatio": 0.439,
+      "skipped": false,
+      "bboxMaxDelta": 0.0064
+    },
+    {
+      "node": "FJ1526",
+      "trianglesBefore": 3072,
+      "trianglesAfter": 1512,
+      "keptRatio": 0.4922,
+      "skipped": false,
+      "bboxMaxDelta": 0.0499
+    },
+    {
+      "node": "FJ1526M",
+      "trianglesBefore": 3072,
+      "trianglesAfter": 1512,
+      "keptRatio": 0.4922,
+      "skipped": false,
+      "bboxMaxDelta": 0.0499
+    },
+    {
+      "node": "FJ1527",
+      "trianglesBefore": 15872,
+      "trianglesAfter": 3968,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.1112
+    },
+    {
+      "node": "FJ1527M",
+      "trianglesBefore": 15872,
+      "trianglesAfter": 3968,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.155
+    },
+    {
+      "node": "FJ1528",
+      "trianglesBefore": 8386,
+      "trianglesAfter": 2344,
+      "keptRatio": 0.2795,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1528M",
+      "trianglesBefore": 8386,
+      "trianglesAfter": 2350,
+      "keptRatio": 0.2802,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1532",
+      "trianglesBefore": 4718,
+      "trianglesAfter": 2240,
+      "keptRatio": 0.4748,
+      "skipped": false,
+      "bboxMaxDelta": 0.0685
+    },
+    {
+      "node": "FJ1532M",
+      "trianglesBefore": 4718,
+      "trianglesAfter": 2266,
+      "keptRatio": 0.4803,
+      "skipped": false,
+      "bboxMaxDelta": 0.0685
+    },
+    {
+      "node": "FJ1533",
+      "trianglesBefore": 2260,
+      "trianglesAfter": 1178,
+      "keptRatio": 0.5212,
+      "skipped": false,
+      "bboxMaxDelta": 0.0412
+    },
+    {
+      "node": "FJ1533M",
+      "trianglesBefore": 2260,
+      "trianglesAfter": 1178,
+      "keptRatio": 0.5212,
+      "skipped": false,
+      "bboxMaxDelta": 0.0413
+    },
+    {
+      "node": "FJ1534",
+      "trianglesBefore": 2816,
+      "trianglesAfter": 1290,
+      "keptRatio": 0.4581,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1534M",
+      "trianglesBefore": 2816,
+      "trianglesAfter": 1306,
+      "keptRatio": 0.4638,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1535",
+      "trianglesBefore": 15068,
+      "trianglesAfter": 5140,
+      "keptRatio": 0.3411,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1535M",
+      "trianglesBefore": 15068,
+      "trianglesAfter": 5190,
+      "keptRatio": 0.3444,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1536",
+      "trianglesBefore": 7202,
+      "trianglesAfter": 3188,
+      "keptRatio": 0.4427,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ1536M",
+      "trianglesBefore": 7202,
+      "trianglesAfter": 3192,
+      "keptRatio": 0.4432,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ1537",
+      "trianglesBefore": 2206,
+      "trianglesAfter": 1288,
+      "keptRatio": 0.5839,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1537M",
+      "trianglesBefore": 2206,
+      "trianglesAfter": 1288,
+      "keptRatio": 0.5839,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1538",
+      "trianglesBefore": 1912,
+      "trianglesAfter": 1544,
+      "keptRatio": 0.8075,
+      "skipped": false,
+      "bboxMaxDelta": 0.0578
+    },
+    {
+      "node": "FJ1538M",
+      "trianglesBefore": 1912,
+      "trianglesAfter": 1556,
+      "keptRatio": 0.8138,
+      "skipped": false,
+      "bboxMaxDelta": 0.0578
+    },
+    {
+      "node": "FJ1539",
+      "trianglesBefore": 3406,
+      "trianglesAfter": 1980,
+      "keptRatio": 0.5813,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1539M",
+      "trianglesBefore": 3406,
+      "trianglesAfter": 1980,
+      "keptRatio": 0.5813,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1540",
+      "trianglesBefore": 5176,
+      "trianglesAfter": 2280,
+      "keptRatio": 0.4405,
+      "skipped": false,
+      "bboxMaxDelta": 0.0895
+    },
+    {
+      "node": "FJ1540M",
+      "trianglesBefore": 5176,
+      "trianglesAfter": 2296,
+      "keptRatio": 0.4436,
+      "skipped": false,
+      "bboxMaxDelta": 0.0895
+    },
+    {
+      "node": "FJ1541",
+      "trianglesBefore": 13164,
+      "trianglesAfter": 6646,
+      "keptRatio": 0.5049,
+      "skipped": false,
+      "bboxMaxDelta": 0.004
+    },
+    {
+      "node": "FJ1541M",
+      "trianglesBefore": 13164,
+      "trianglesAfter": 6638,
+      "keptRatio": 0.5043,
+      "skipped": false,
+      "bboxMaxDelta": 0.005
+    },
+    {
+      "node": "FJ1542",
+      "trianglesBefore": 9066,
+      "trianglesAfter": 5202,
+      "keptRatio": 0.5738,
+      "skipped": false,
+      "bboxMaxDelta": 0.0533
+    },
+    {
+      "node": "FJ1542M",
+      "trianglesBefore": 9066,
+      "trianglesAfter": 5214,
+      "keptRatio": 0.5751,
+      "skipped": false,
+      "bboxMaxDelta": 0.0533
+    },
+    {
+      "node": "FJ1543",
+      "trianglesBefore": 1192,
+      "trianglesAfter": 890,
+      "keptRatio": 0.7466,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1543M",
+      "trianglesBefore": 1192,
+      "trianglesAfter": 890,
+      "keptRatio": 0.7466,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1544",
+      "trianglesBefore": 7422,
+      "trianglesAfter": 2042,
+      "keptRatio": 0.2751,
+      "skipped": false,
+      "bboxMaxDelta": 0.4301
+    },
+    {
+      "node": "FJ1544M",
+      "trianglesBefore": 7422,
+      "trianglesAfter": 2038,
+      "keptRatio": 0.2746,
+      "skipped": false,
+      "bboxMaxDelta": 0.27
+    },
+    {
+      "node": "FJ1545",
+      "trianglesBefore": 7808,
+      "trianglesAfter": 2392,
+      "keptRatio": 0.3064,
+      "skipped": false,
+      "bboxMaxDelta": 0.0054
+    },
+    {
+      "node": "FJ1545M",
+      "trianglesBefore": 7808,
+      "trianglesAfter": 2406,
+      "keptRatio": 0.3081,
+      "skipped": false,
+      "bboxMaxDelta": 0.0055
+    },
+    {
+      "node": "FJ1546",
+      "trianglesBefore": 6256,
+      "trianglesAfter": 2188,
+      "keptRatio": 0.3497,
+      "skipped": false,
+      "bboxMaxDelta": 0.0224
+    },
+    {
+      "node": "FJ1546M",
+      "trianglesBefore": 6256,
+      "trianglesAfter": 2202,
+      "keptRatio": 0.352,
+      "skipped": false,
+      "bboxMaxDelta": 0.0223
+    },
+    {
+      "node": "FJ1547",
+      "trianglesBefore": 1362,
+      "trianglesAfter": 1032,
+      "keptRatio": 0.7577,
+      "skipped": false,
+      "bboxMaxDelta": 4.9701
+    },
+    {
+      "node": "FJ1547M",
+      "trianglesBefore": 1362,
+      "trianglesAfter": 1036,
+      "keptRatio": 0.7606,
+      "skipped": false,
+      "bboxMaxDelta": 4.9701
+    },
+    {
+      "node": "FJ1548",
+      "trianglesBefore": 1736,
+      "trianglesAfter": 1142,
+      "keptRatio": 0.6578,
+      "skipped": false,
+      "bboxMaxDelta": 0.15
+    },
+    {
+      "node": "FJ1548M",
+      "trianglesBefore": 1736,
+      "trianglesAfter": 1136,
+      "keptRatio": 0.6544,
+      "skipped": false,
+      "bboxMaxDelta": 0.15
+    },
+    {
+      "node": "FJ1551",
+      "trianglesBefore": 410,
+      "trianglesAfter": 410,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1551M",
+      "trianglesBefore": 410,
+      "trianglesAfter": 410,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1555",
+      "trianglesBefore": 650,
+      "trianglesAfter": 568,
+      "keptRatio": 0.8738,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1556",
+      "trianglesBefore": 680,
+      "trianglesAfter": 596,
+      "keptRatio": 0.8765,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1558",
+      "trianglesBefore": 13396,
+      "trianglesAfter": 7076,
+      "keptRatio": 0.5282,
+      "skipped": false,
+      "bboxMaxDelta": 0.081
+    },
+    {
+      "node": "FJ1559",
+      "trianglesBefore": 732,
+      "trianglesAfter": 652,
+      "keptRatio": 0.8907,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1560",
+      "trianglesBefore": 392,
+      "trianglesAfter": 392,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1561",
+      "trianglesBefore": 3898,
+      "trianglesAfter": 1626,
+      "keptRatio": 0.4171,
+      "skipped": false,
+      "bboxMaxDelta": 0.0005
+    },
+    {
+      "node": "FJ1562",
+      "trianglesBefore": 1938,
+      "trianglesAfter": 1684,
+      "keptRatio": 0.8689,
+      "skipped": false,
+      "bboxMaxDelta": 0.0058
+    },
+    {
+      "node": "FJ1563",
+      "trianglesBefore": 1044,
+      "trianglesAfter": 912,
+      "keptRatio": 0.8736,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1564",
+      "trianglesBefore": 1418,
+      "trianglesAfter": 1180,
+      "keptRatio": 0.8322,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1565",
+      "trianglesBefore": 5358,
+      "trianglesAfter": 2270,
+      "keptRatio": 0.4237,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1566",
+      "trianglesBefore": 816,
+      "trianglesAfter": 760,
+      "keptRatio": 0.9314,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1567",
+      "trianglesBefore": 1566,
+      "trianglesAfter": 1312,
+      "keptRatio": 0.8378,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1568",
+      "trianglesBefore": 860,
+      "trianglesAfter": 820,
+      "keptRatio": 0.9535,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1569",
+      "trianglesBefore": 720,
+      "trianglesAfter": 694,
+      "keptRatio": 0.9639,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1570",
+      "trianglesBefore": 2596,
+      "trianglesAfter": 1400,
+      "keptRatio": 0.5393,
+      "skipped": false,
+      "bboxMaxDelta": 0.071
+    },
+    {
+      "node": "FJ1571",
+      "trianglesBefore": 4074,
+      "trianglesAfter": 2032,
+      "keptRatio": 0.4988,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1572",
+      "trianglesBefore": 2756,
+      "trianglesAfter": 1848,
+      "keptRatio": 0.6705,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1573",
+      "trianglesBefore": 10224,
+      "trianglesAfter": 2744,
+      "keptRatio": 0.2684,
+      "skipped": false,
+      "bboxMaxDelta": 0.0727
+    },
+    {
+      "node": "FJ1574",
+      "trianglesBefore": 3078,
+      "trianglesAfter": 1614,
+      "keptRatio": 0.5244,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1575",
+      "trianglesBefore": 2590,
+      "trianglesAfter": 1182,
+      "keptRatio": 0.4564,
+      "skipped": false,
+      "bboxMaxDelta": 0.0442
+    },
+    {
+      "node": "FJ1576",
+      "trianglesBefore": 1248,
+      "trianglesAfter": 924,
+      "keptRatio": 0.7404,
+      "skipped": false,
+      "bboxMaxDelta": 0.0293
+    },
+    {
+      "node": "FJ1577",
+      "trianglesBefore": 1436,
+      "trianglesAfter": 1262,
+      "keptRatio": 0.8788,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1578",
+      "trianglesBefore": 2242,
+      "trianglesAfter": 1416,
+      "keptRatio": 0.6316,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ1579",
+      "trianglesBefore": 2272,
+      "trianglesAfter": 1468,
+      "keptRatio": 0.6461,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1580",
+      "trianglesBefore": 728,
+      "trianglesAfter": 608,
+      "keptRatio": 0.8352,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1582",
+      "trianglesBefore": 3956,
+      "trianglesAfter": 1802,
+      "keptRatio": 0.4555,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1583",
+      "trianglesBefore": 1956,
+      "trianglesAfter": 1718,
+      "keptRatio": 0.8783,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1584",
+      "trianglesBefore": 1032,
+      "trianglesAfter": 900,
+      "keptRatio": 0.8721,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1585",
+      "trianglesBefore": 1410,
+      "trianglesAfter": 1214,
+      "keptRatio": 0.861,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1586",
+      "trianglesBefore": 5414,
+      "trianglesAfter": 2446,
+      "keptRatio": 0.4518,
+      "skipped": false,
+      "bboxMaxDelta": 0.046
+    },
+    {
+      "node": "FJ1587",
+      "trianglesBefore": 13780,
+      "trianglesAfter": 7548,
+      "keptRatio": 0.5478,
+      "skipped": false,
+      "bboxMaxDelta": 0.0441
+    },
+    {
+      "node": "FJ1588",
+      "trianglesBefore": 804,
+      "trianglesAfter": 658,
+      "keptRatio": 0.8184,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1589",
+      "trianglesBefore": 1572,
+      "trianglesAfter": 1350,
+      "keptRatio": 0.8588,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1590",
+      "trianglesBefore": 886,
+      "trianglesAfter": 852,
+      "keptRatio": 0.9616,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1591",
+      "trianglesBefore": 674,
+      "trianglesAfter": 636,
+      "keptRatio": 0.9436,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1592",
+      "trianglesBefore": 2632,
+      "trianglesAfter": 1444,
+      "keptRatio": 0.5486,
+      "skipped": false,
+      "bboxMaxDelta": 0.0258
+    },
+    {
+      "node": "FJ1593",
+      "trianglesBefore": 4102,
+      "trianglesAfter": 2134,
+      "keptRatio": 0.5202,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1594",
+      "trianglesBefore": 2778,
+      "trianglesAfter": 1940,
+      "keptRatio": 0.6983,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ1595",
+      "trianglesBefore": 10344,
+      "trianglesAfter": 2948,
+      "keptRatio": 0.285,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ1596",
+      "trianglesBefore": 3116,
+      "trianglesAfter": 1810,
+      "keptRatio": 0.5809,
+      "skipped": false,
+      "bboxMaxDelta": 0.0135
+    },
+    {
+      "node": "FJ1597",
+      "trianglesBefore": 2608,
+      "trianglesAfter": 1214,
+      "keptRatio": 0.4655,
+      "skipped": false,
+      "bboxMaxDelta": 0.0228
+    },
+    {
+      "node": "FJ1598",
+      "trianglesBefore": 1236,
+      "trianglesAfter": 906,
+      "keptRatio": 0.733,
+      "skipped": false,
+      "bboxMaxDelta": 0.023
+    },
+    {
+      "node": "FJ1599",
+      "trianglesBefore": 1450,
+      "trianglesAfter": 1252,
+      "keptRatio": 0.8634,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2542",
+      "trianglesBefore": 2082,
+      "trianglesAfter": 1820,
+      "keptRatio": 0.8742,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2543",
+      "trianglesBefore": 364,
+      "trianglesAfter": 364,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2547",
+      "trianglesBefore": 2086,
+      "trianglesAfter": 1798,
+      "keptRatio": 0.8619,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2548",
+      "trianglesBefore": 368,
+      "trianglesAfter": 368,
+      "keptRatio": 1,
+      "skipped": true,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2738",
+      "trianglesBefore": 8214,
+      "trianglesAfter": 4828,
+      "keptRatio": 0.5878,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2739",
+      "trianglesBefore": 2888,
+      "trianglesAfter": 2196,
+      "keptRatio": 0.7604,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2740",
+      "trianglesBefore": 7422,
+      "trianglesAfter": 4076,
+      "keptRatio": 0.5492,
+      "skipped": false,
+      "bboxMaxDelta": 0.0175
+    },
+    {
+      "node": "FJ2741",
+      "trianglesBefore": 12318,
+      "trianglesAfter": 5072,
+      "keptRatio": 0.4118,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ2742",
+      "trianglesBefore": 5904,
+      "trianglesAfter": 4244,
+      "keptRatio": 0.7188,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2743",
+      "trianglesBefore": 41400,
+      "trianglesAfter": 10350,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ2745",
+      "trianglesBefore": 9152,
+      "trianglesAfter": 2288,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.02
+    },
+    {
+      "node": "FJ2746",
+      "trianglesBefore": 3268,
+      "trianglesAfter": 1764,
+      "keptRatio": 0.5398,
+      "skipped": false,
+      "bboxMaxDelta": 0.0328
+    },
+    {
+      "node": "FJ2747",
+      "trianglesBefore": 10702,
+      "trianglesAfter": 6422,
+      "keptRatio": 0.6001,
+      "skipped": false,
+      "bboxMaxDelta": 0.0016
+    },
+    {
+      "node": "FJ2748",
+      "trianglesBefore": 13872,
+      "trianglesAfter": 3468,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0101
+    },
+    {
+      "node": "FJ2750",
+      "trianglesBefore": 7594,
+      "trianglesAfter": 4226,
+      "keptRatio": 0.5565,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2751",
+      "trianglesBefore": 2874,
+      "trianglesAfter": 2168,
+      "keptRatio": 0.7543,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2752",
+      "trianglesBefore": 7448,
+      "trianglesAfter": 3968,
+      "keptRatio": 0.5328,
+      "skipped": false,
+      "bboxMaxDelta": 0.0023
+    },
+    {
+      "node": "FJ2753",
+      "trianglesBefore": 12312,
+      "trianglesAfter": 5072,
+      "keptRatio": 0.412,
+      "skipped": false,
+      "bboxMaxDelta": 0.004
+    },
+    {
+      "node": "FJ2754",
+      "trianglesBefore": 5912,
+      "trianglesAfter": 4290,
+      "keptRatio": 0.7256,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2755",
+      "trianglesBefore": 41400,
+      "trianglesAfter": 10350,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0078
+    },
+    {
+      "node": "FJ2757",
+      "trianglesBefore": 9152,
+      "trianglesAfter": 2288,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0133
+    },
+    {
+      "node": "FJ2758",
+      "trianglesBefore": 25752,
+      "trianglesAfter": 6438,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0114
+    },
+    {
+      "node": "FJ2759",
+      "trianglesBefore": 10702,
+      "trianglesAfter": 6482,
+      "keptRatio": 0.6057,
+      "skipped": false,
+      "bboxMaxDelta": 0.0135
+    },
+    {
+      "node": "FJ2760",
+      "trianglesBefore": 13872,
+      "trianglesAfter": 3468,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.01
+    },
+    {
+      "node": "FJ2762",
+      "trianglesBefore": 1632,
+      "trianglesAfter": 1484,
+      "keptRatio": 0.9093,
+      "skipped": false,
+      "bboxMaxDelta": 0.0002
+    },
+    {
+      "node": "FJ2778",
+      "trianglesBefore": 6214,
+      "trianglesAfter": 4060,
+      "keptRatio": 0.6534,
+      "skipped": false,
+      "bboxMaxDelta": 0.0045
+    },
+    {
+      "node": "FJ2780",
+      "trianglesBefore": 6304,
+      "trianglesAfter": 3394,
+      "keptRatio": 0.5384,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2782",
+      "trianglesBefore": 4842,
+      "trianglesAfter": 3484,
+      "keptRatio": 0.7195,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2784",
+      "trianglesBefore": 6092,
+      "trianglesAfter": 3444,
+      "keptRatio": 0.5653,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2785",
+      "trianglesBefore": 9290,
+      "trianglesAfter": 4482,
+      "keptRatio": 0.4825,
+      "skipped": false,
+      "bboxMaxDelta": 0.0082
+    },
+    {
+      "node": "FJ2788",
+      "trianglesBefore": 1152,
+      "trianglesAfter": 480,
+      "keptRatio": 0.4167,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2796",
+      "trianglesBefore": 6198,
+      "trianglesAfter": 4080,
+      "keptRatio": 0.6583,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2798",
+      "trianglesBefore": 6084,
+      "trianglesAfter": 3360,
+      "keptRatio": 0.5523,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2800",
+      "trianglesBefore": 4812,
+      "trianglesAfter": 3528,
+      "keptRatio": 0.7332,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2802",
+      "trianglesBefore": 6092,
+      "trianglesAfter": 3434,
+      "keptRatio": 0.5637,
+      "skipped": false,
+      "bboxMaxDelta": 0.0006
+    },
+    {
+      "node": "FJ2803",
+      "trianglesBefore": 10650,
+      "trianglesAfter": 5014,
+      "keptRatio": 0.4708,
+      "skipped": false,
+      "bboxMaxDelta": 0.0188
+    },
+    {
+      "node": "FJ2806",
+      "trianglesBefore": 1148,
+      "trianglesAfter": 444,
+      "keptRatio": 0.3868,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ2809",
+      "trianglesBefore": 6580,
+      "trianglesAfter": 4468,
+      "keptRatio": 0.679,
+      "skipped": false,
+      "bboxMaxDelta": 0
+    },
+    {
+      "node": "FJ3131",
+      "trianglesBefore": 68522,
+      "trianglesAfter": 17130,
+      "keptRatio": 0.25,
+      "skipped": false,
+      "bboxMaxDelta": 0.0699
+    }
+  ],
+  "status": "Evaluation build only. Simplification alters geometry; requires anatomy review before any use."
+}

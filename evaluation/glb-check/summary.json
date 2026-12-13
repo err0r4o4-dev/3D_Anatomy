@@ -1,0 +1,36 @@
+{
+  "FileName": "skeletal_muscle_cell_anatomy.glb",
+  "SourcePath": "C:\\Users\\title\\Downloads\\skeletal_muscle_cell_anatomy.glb",
+  "SHA256": "EBA5B08C1107024175CCA01FBF956C2BDEF164AC77826F9F91628E7706D97BA9",
+  "Bytes": 1792184,
+  "Format": "glTF Binary (GLB)",
+  "GLTFVersion": "2.0",
+  "Generator": "Sketchfab-15.49.0",
+  "MeshCount": 5,
+  "NodeCount": 13,
+  "MaterialCount": 3,
+  "EmbeddedImageCount": 1,
+  "Vertices": 30596,
+  "Triangles": 31800,
+  "IndexPrimitiveMode": "TRIANGLES",
+  "LicenseMetadata": "CC-BY-4.0",
+  "LicenseSource": "Embedded glTF asset.extras",
+  "Author": "_Bonehead14",
+  "SourceURL": "https://sketchfab.com/3d-models/skeletal-muscle-cell-anatomy-a491668e5891445e8e29d6ac4abf41bd",
+  "Units": "Not declared in GLB metadata",
+  "CoordinateScale": "Root transform includes scale 0.0032797237; physical unit meaning not established",
+  "SelectableMeshNodes": [
+    "Object_4",
+    "Object_6",
+    "Object_8",
+    "Object_10",
+    "Object_12"
+  ],
+  "Limitations": [
+    "No visual shaded render performed",
+    "No independent anatomy review",
+    "No clinical validation",
+    "Mesh names are generic and do not expose fiber/myofibril/sarcomere semantic hierarchy",
+    "Raw accessor bounds require node-transform evaluation before world-space measurement"
+  ]
+}

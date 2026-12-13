@@ -1,0 +1,12 @@
+{
+  "input": "C:/Users/title/Downloads/skeletal_muscle_cell_anatomy.glb",
+  "bytes": 1792184,
+  "meshInstances": 5,
+  "sampledSegments": 11925,
+  "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+  "limitations": [
+    "Wireframe preview only",
+    "Sampled triangles",
+    "Scene scale is not physically calibrated"
+  ]
+}

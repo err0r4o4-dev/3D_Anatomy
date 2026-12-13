@@ -1,0 +1,9 @@
+{
+  "name": "anatomy-evaluation-viewer",
+  "private": true,
+  "type": "module",
+  "description": "Local shaded GLB viewer for Phase 0 evaluation only (not the app).",
+  "devDependencies": {
+    "three": "0.187.0"
+  }
+}

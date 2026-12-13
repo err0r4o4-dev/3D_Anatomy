@@ -1,0 +1,29 @@
+{
+  "ArchiveSHA256": "40665852C49F218326590E204DB91064A1ECFC3C6F8CBD7BBBCAAC62C7CD409E",
+  "MeshCount": 2234,
+  "Vertices": 4209773.0,
+  "Faces": 6681030.0,
+  "InvalidPositionIndices": 0.0,
+  "NonFiniteVertices": 0.0,
+  "UnitsEvidence": "All OBJ headers label Bounds(mm); not an independent physical calibration",
+  "BoundsMin": [
+    -334.119,
+    -246.783,
+    -78.1112
+  ],
+  "BoundsMax": [
+    332.825,
+    45.2476,
+    1651.63
+  ],
+  "HeadersDifferingOver001mm": 749,
+  "MaximumHeaderBoundsDeltaMm": 0.5240000000001146,
+  "View": "Orthographic point overview and six wireframe samples; panels auto-fit independently",
+  "Limitations": [
+    "No clinical or independent scientific review",
+    "No surface manifold, winding, normal or self-intersection checks",
+    "No WebGL/mobile/FPS test",
+    "No DICOM coordinate-frame registration",
+    "License clarification pending"
+  ]
+}

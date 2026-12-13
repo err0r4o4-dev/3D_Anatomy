@@ -1,0 +1,43 @@
+{
+  "name": "bp3d-muscle-isa",
+  "generatedAt": "2026-12-13T18:28:32.788Z",
+  "sourceObjDir": "evaluation/bp3d-muscle-glb-2026-12-14/obj",
+  "objFiles": 323,
+  "sourceVertices": 1483164,
+  "sourceTriangles": 2086974,
+  "meshNodesInOptimized": 323,
+  "licenseInObjHeaders": [
+    "Creative Commons Attribution-Share Alike 2.1 Japan"
+  ],
+  "transform": "root node: scale 0.001 (mm -> m), rotation -90deg about X (BodyParts3D Z-up -> glTF Y-up)",
+  "outputs": {
+    "raw": {
+      "file": "bp3d-muscle-isa-raw.glb",
+      "bytes": 60897744,
+      "sha256": "CA4F2CE9B4FED1EDBD5B06EE45A1A2641BDF18A91DE45AEBE2D7628540B14C4D",
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "hints": 0,
+        "messages": []
+      }
+    },
+    "meshopt": {
+      "file": "bp3d-muscle-isa-meshopt.glb",
+      "bytes": 17980300,
+      "sha256": "8E53D8E5E6F97AFBBB95056520ADED26668EA776AF7BAED9879FF390897D49A9",
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 2,
+        "hints": 0,
+        "messages": [
+          "UNSUPPORTED_EXTENSION: Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'.",
+          "UNUSED_OBJECT: This object may be unused."
+        ]
+      }
+    }
+  },
+  "status": "Evaluation build only. Not accepted: license discrepancy and anatomy review open; no shaded/browser check yet."
+}
